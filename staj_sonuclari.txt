@@ -1,0 +1,19 @@
+basvuruNo=1001
+ogrenciNo=123456
+ad=Ali
+soyad=Yilmaz
+kurumAdi=ABC Yazilim A.S.
+basvurulanGun=20
+hesaplananIsGunu=20
+fiiliStajGunu=20
+kabulEdilenGun=15
+
+basvuruNo=1002
+ogrenciNo=123457
+ad=Ayse
+soyad=Demir
+kurumAdi=DEF Teknoloji A.S.
+basvurulanGun=20
+hesaplananIsGunu=20
+fiiliStajGunu=20
+kabulEdilenGun=18
